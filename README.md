@@ -58,7 +58,7 @@ The workbook also includes a data dictionary, pathway reference sheet and datase
 - Created the project folder structure.
 - Prepared the initial project brief.
 
-### Phase 2: Dataset Design and Generation – In Progress
+### Phase 2: Dataset Design and Generation 
 
 - Designed an initial learner dataset.
 - Generated 1,000 synthetic learner records.
@@ -66,13 +66,24 @@ The workbook also includes a data dictionary, pathway reference sheet and datase
 - Created a learning pathway reference sheet.
 - Started performing data quality checks in Excel.
 - Practised using COUNTIF to identify duplicate learner IDs.
+- 
+### Phase 3: Data Cleaning and Preparation – In Progress
 
+- Imported the synthetic learner dataset into Power BI.
+- Opened the dataset in Power Query Editor.
+- Inspected the seven learner profile columns.
+- Enabled data profiling tools.
+- Checked learner ID uniqueness.
+- Confirmed 1,000 distinct and 1,000 unique learner IDs.
+- Reported no missing values or data errors.
+- Documented preliminary data quality findings.
+
+**Next steps:**
+- Finalise data type validation.
+- Rename and organise the Power Query table.
+- Apply transformations where necessary.
+- Load the prepared dataset into Power BI.
 ### Upcoming Phases
-
-**Phase 3: Data Cleaning and Preparation**
-- Import data into Power BI.
-- Use Power Query to clean and transform records.
-- Validate data types and categories.
 
 **Phase 4: Data Analysis**
 - Develop analytical measures using DAX.
