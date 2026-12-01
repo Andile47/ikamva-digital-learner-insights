@@ -67,7 +67,7 @@ The workbook also includes a data dictionary, pathway reference sheet and datase
 - Started performing data quality checks in Excel.
 - Practised using COUNTIF to identify duplicate learner IDs.
 - 
-### Phase 3: Data Cleaning and Preparation – In Progress
+### Phase 3: Data Cleaning and Preparation
 
 - Imported the synthetic learner dataset into Power BI.
 - Opened the dataset in Power Query Editor.
@@ -78,17 +78,26 @@ The workbook also includes a data dictionary, pathway reference sheet and datase
 - Reported no missing values or data errors.
 - Documented preliminary data quality findings.
 
-**Next steps:**
-- Finalise data type validation.
-- Rename and organise the Power Query table.
-- Apply transformations where necessary.
-- Load the prepared dataset into Power BI.
-### Upcoming Phases
-
 **Phase 4: Data Analysis**
-- Develop analytical measures using DAX.
-- Explore learner distribution and registration trends.
-- Identify relevant business insights.
+Completed activities:
+
+-Created DAX measures for Total Learners, Total Provinces and Total Learning Pathways.
+-Created KPI cards to display key learner metrics.
+-Built a bar chart showing learner distribution by province.
+-Built a bar chart showing learner distribution by learning pathway.
+-Created a column chart showing learner distribution by education level.
+-Identified potential business insights and data quality improvement opportunities.
+
+Key findings from the synthetic dataset:
+-Gauteng has the highest learner representation by province.
+-Data Analytics has the highest learner representation by learning pathway.
+-Bachelor's Degree has the highest learner representation by education level.
+-Other / Not specified has the lowest learner representation by education level.
+
+Next steps:
+-Explore data modelling.
+-Develop additional DAX measures.
+-Improve dashboard layout and presentation.
 
 **Phase 5: Dashboard Development**
 - Design interactive Power BI reports.
