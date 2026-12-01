@@ -58,16 +58,16 @@ The workbook also includes a data dictionary, pathway reference sheet and datase
 - Created the project folder structure.
 - Prepared the initial project brief.
 
-### Phase 2: Dataset Design and Generation 
+### Phase 2: Dataset Design and Generation – Completed
 
-- Designed an initial learner dataset.
-- Generated 1,000 synthetic learner records.
+- Designed the initial synthetic learner dataset.
+- Generated 1,000 fictional learner records.
 - Created a data dictionary.
 - Created a learning pathway reference sheet.
-- Started performing data quality checks in Excel.
+- Performed initial data quality checks.
 - Practised using COUNTIF to identify duplicate learner IDs.
-- 
-### Phase 3: Data Cleaning and Preparation
+
+### Phase 3: Data Cleaning and Preparation – Completed
 
 - Imported the synthetic learner dataset into Power BI.
 - Opened the dataset in Power Query Editor.
@@ -78,34 +78,39 @@ The workbook also includes a data dictionary, pathway reference sheet and datase
 - Reported no missing values or data errors.
 - Documented preliminary data quality findings.
 
-**Phase 4: Data Analysis**
-Completed activities:
+### Phase 4: Data Analysis and Data Modelling – In Progress
 
--Created DAX measures for Total Learners, Total Provinces and Total Learning Pathways.
--Created KPI cards to display key learner metrics.
--Built a bar chart showing learner distribution by province.
--Built a bar chart showing learner distribution by learning pathway.
--Created a column chart showing learner distribution by education level.
--Identified potential business insights and data quality improvement opportunities.
+**Completed activities:**
 
-Key findings from the synthetic dataset:
--Gauteng has the highest learner representation by province.
--Data Analytics has the highest learner representation by learning pathway.
--Bachelor's Degree has the highest learner representation by education level.
--Other / Not specified has the lowest learner representation by education level.
+- Created DAX measures for Total Learners, Total Provinces and Total Learning Pathways.
+- Created KPI cards to display key learner metrics.
+- Built a bar chart showing learner distribution by province.
+- Built a bar chart showing learner distribution by learning pathway.
+- Created a column chart showing learner distribution by education level.
+- Identified potential business insights and data quality improvement opportunities.
 
-Next steps:
--Explore data modelling.
--Develop additional DAX measures.
--Improve dashboard layout and presentation.
+**Key findings from the synthetic dataset:**
 
-**Phase 5: Dashboard Development**
+- Gauteng has the highest learner representation by province.
+- Data Analytics has the highest learner representation by learning pathway.
+- Bachelor's Degree has the highest learner representation by education level.
+- Other / Not specified has the lowest learner representation by education level.
+
+**Remaining activities:**
+
+- Explore data modelling concepts.
+- Develop additional DAX measures.
+- Improve dashboard layout and presentation.
+
+### Phase 5: Dashboard Development – Upcoming
+
 - Design interactive Power BI reports.
 - Develop KPI cards, charts and filters.
 - Build an executive overview.
 
-**Phase 6: Presentation**
-- Document findings.
+### Phase 6: Presentation – Upcoming
+
+- Document analytical findings.
 - Develop business recommendations.
 - Prepare a working prototype for Ikamva Digital.
 
