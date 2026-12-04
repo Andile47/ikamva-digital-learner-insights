@@ -2,40 +2,36 @@
 
 ## Project Overview
 
-This project focuses on developing an interactive Business Intelligence dashboard prototype for Ikamva Digital using Microsoft Power BI.
+This project is a Business Intelligence dashboard prototype being developed in Microsoft Power BI to explore learner demographics, geographic distribution, educational backgrounds and learning pathway preferences.
 
-The objective is to explore learner demographics, geographical distribution, educational backgrounds and learning pathway preferences through data analysis and visualisation.
-
-The project uses synthetic learner data generated for demonstration purposes because access to the organisation's actual learner database has not been provided.
+The project uses **1,000 synthetic learner records** created for learning and demonstration purposes. It does not use Ikamva Digital's actual learner database.
 
 ## Business Objective
 
-Develop a dashboard prototype that demonstrates how data analytics can support organisational decision-making by helping stakeholders understand:
+The prototype demonstrates how learner registration data can be transformed into information that supports organisational planning. It explores:
 
-- Learner demographics and distribution.
-- Geographic representation across South African provinces.
-- Educational backgrounds and institution types.
-- Popular digital learning pathways.
-- Registration trends over time.
+- Learner distribution across South African provinces.
+- Learner education levels and institution types.
+- Representation across digital learning pathways.
+- High-level learner profile indicators.
 
-Additional learner engagement and course performance analysis may be introduced if suitable activity data becomes available.
+The intended audience is programme and learning stakeholders who may use these insights to understand the composition of a learner population and identify areas for further investigation.
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | Microsoft Excel | Dataset organisation and initial data quality checks |
-| Power BI Desktop | Data modelling and interactive dashboard development |
-| Power Query | Data cleaning and transformation |
-| DAX | Calculated measures and KPIs |
-| Python | Planned additional data analysis |
-| GitHub | Version control and project documentation |
+| Power BI Desktop | Data modelling, measures and dashboard visualisation |
+| Power Query | Data inspection and preparation |
+| DAX | KPI and analytical measures |
+| Git and GitHub | Version control and project documentation |
 
-## Dataset Description
+Python is a potential extension for additional analysis; it is not currently a core part of the Power BI prototype.
 
-A synthetic dataset containing 1,000 fictional learner records was generated.
+## Dataset
 
-The initial dataset includes:
+The synthetic dataset contains 1,000 fictional learner records with these profile fields:
 
 - Learner ID
 - Registration Date
@@ -45,81 +41,82 @@ The initial dataset includes:
 - Institution Type
 - Learning Pathway
 
-The workbook also includes a data dictionary, pathway reference sheet and dataset documentation.
+Supporting documentation includes a data dictionary, data quality report and learning pathway reference information.
 
-**Important:** The dataset is entirely fictional. The fields and category options are provisional and have not yet been verified against Ikamva Digital's official learner profile form.
+> **Data disclaimer:** All records are fictional. The dataset's fields and category options are provisional and have not been verified against Ikamva Digital's official learner registration form. Findings must not be interpreted as actual organisational statistics.
 
 ## Project Progress
 
-### Phase 1: Project Setup – Completed
+### Phase 1: Project Setup — Completed
 
-- Selected Microsoft Power BI Desktop as the primary dashboard platform.
-- Established the project objectives.
-- Created the project folder structure.
-- Prepared the initial project brief.
+- Defined the project objective and scope.
+- Selected Power BI Desktop as the primary BI tool.
+- Created the project folder structure and project brief.
 
-### Phase 2: Dataset Design and Generation – Completed
+### Phase 2: Dataset Design and Generation — Completed
 
-- Designed the initial synthetic learner dataset.
-- Generated 1,000 fictional learner records.
-- Created a data dictionary.
-- Created a learning pathway reference sheet.
-- Performed initial data quality checks.
-- Practised using COUNTIF to identify duplicate learner IDs.
+- Designed and generated 1,000 fictional learner records.
+- Created a data dictionary and learning pathway reference sheet.
+- Performed initial data quality checks, including duplicate ID checks.
 
-### Phase 3: Data Cleaning and Preparation – Completed
+### Phase 3: Data Cleaning and Preparation — Completed
 
-- Imported the synthetic learner dataset into Power BI.
-- Opened the dataset in Power Query Editor.
-- Inspected the seven learner profile columns.
-- Enabled data profiling tools.
-- Checked learner ID uniqueness.
+- Imported the learner dataset into Power BI.
+- Inspected the seven learner profile columns in Power Query.
+- Used data profiling to review column quality and distribution.
 - Confirmed 1,000 distinct and 1,000 unique learner IDs.
-- Reported no missing values or data errors.
-- Documented preliminary data quality findings.
+- Recorded no missing values or data errors in the initial quality review.
 
-### Phase 4: Data Analysis and Data Modelling – In Progress
-
-**Completed activities:**
+### Phase 4: Data Analysis and Data Modelling — Completed
 
 - Created DAX measures for Total Learners, Total Provinces and Total Learning Pathways.
-- Created KPI cards to display key learner metrics.
-- Built a bar chart showing learner distribution by province.
-- Built a bar chart showing learner distribution by learning pathway.
-- Created a column chart showing learner distribution by education level.
-- Identified potential business insights and data quality improvement opportunities.
-- Explore data modelling concepts.
-- Develop additional DAX measures.
+- Created KPI cards for the headline learner metrics.
+- Built a clustered bar chart for learner distribution by province.
+- Built a clustered bar chart for learner distribution by learning pathway.
+- Built a clustered column chart for learner distribution by education level.
+- Created a learning pathway dimension table and established its relationship with the learner data model.
+- Checked that the education-level visual displays all six education-level categories and their learner counts.
 
-**Key findings from the synthetic dataset:**
+**Initial findings from the synthetic dataset:**
 
 - Gauteng has the highest learner representation by province.
 - Data Analytics has the highest learner representation by learning pathway.
 - Bachelor's Degree has the highest learner representation by education level.
 - Other / Not specified has the lowest learner representation by education level.
 
-**Remaining activities:**
-- Improve dashboard layout and presentation.
+These findings describe only the generated sample dataset.
 
-### Phase 5: Dashboard Development – Upcoming
+### Phase 5: Dashboard Development — In Progress
 
-- Design interactive Power BI reports.
-- Develop KPI cards, charts and filters.
-- Build an executive overview.
+Current work focuses on improving the report's layout, readability and presentation. The next development tasks are:
 
-### Phase 6: Presentation – Upcoming
+- Refine the dashboard canvas, spacing and visual alignment.
+- Review KPI number formatting so values display clearly.
+- Add appropriate slicers and test cross-filtering between visuals.
+- Check chart titles, labels, legends and tooltips.
+- Test the report for usability and consistency.
 
-- Document analytical findings.
-- Develop business recommendations.
-- Prepare a working prototype for Ikamva Digital.
+### Phase 6: Insights and Presentation — Upcoming
+
+- Capture clear screenshots of the completed report pages.
+- Document the final analytical findings and their limitations.
+- Develop cautious, data-supported recommendations.
+- Prepare the prototype for a stakeholder-style walkthrough.
+
+## Repository Documentation
+
+- [Data dictionary](documentation/data_dictionary.md)
+- [Data quality report](documentation/data_quality_report.md)
+- [Phase 4 analysis notes](documentation/phase4_analysis.md)
+- [Synthetic source dataset](data/raw/Ikamva_Digital_Synthetic_Learner_Dataset_v0.1.xlsx)
 
 ## Project Limitations
 
-- No actual Ikamva Digital learner records are being used.
-- The synthetic dataset does not represent the organisation's actual learner population.
-- Profile fields and dropdown options are provisional.
-- Course engagement and completion cannot be established from registration profile data alone.
+- The dataset is synthetic and does not represent Ikamva Digital's actual learner population.
+- The learner profile fields and category options are provisional.
+- Registration profile data alone cannot establish learner engagement, attendance, course completion or outcomes.
+- Any recommendations based on this prototype would need validation against approved, representative organisational data.
 
 ## Project Objective
 
-The final deliverable will be a working Power BI dashboard prototype demonstrating practical data analytics, data preparation, business intelligence and data visualisation skills.
+The final deliverable is a documented Power BI dashboard prototype demonstrating practical skills in data preparation, data modelling, DAX, business intelligence and data visualisation.
