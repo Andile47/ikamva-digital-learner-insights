@@ -88,6 +88,8 @@ The workbook also includes a data dictionary, pathway reference sheet and datase
 - Built a bar chart showing learner distribution by learning pathway.
 - Created a column chart showing learner distribution by education level.
 - Identified potential business insights and data quality improvement opportunities.
+- Explore data modelling concepts.
+- Develop additional DAX measures.
 
 **Key findings from the synthetic dataset:**
 
@@ -97,9 +99,6 @@ The workbook also includes a data dictionary, pathway reference sheet and datase
 - Other / Not specified has the lowest learner representation by education level.
 
 **Remaining activities:**
-
-- Explore data modelling concepts.
-- Develop additional DAX measures.
 - Improve dashboard layout and presentation.
 
 ### Phase 5: Dashboard Development – Upcoming
