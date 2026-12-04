@@ -68,10 +68,3 @@ Potential applications include:
 The dataset contains 1,000 synthetic learner records generated for learning and demonstration purposes.
 
 The findings are illustrative and must not be interpreted as actual Ikamva Digital organisational statistics.
-
-## 7. Next Steps
-
-- Explore data modelling concepts.
-- Develop additional DAX measures.
-- Expand dashboard analysis.
-- Improve dashboard design and presentation.
